@@ -1,149 +1,138 @@
-# boby-boilerplate
+# Minetools
 
-[![CI](https://github.com/bobywan/boby-boilerplate/actions/workflows/ci.yml/badge.svg)](https://github.com/bobywan/boby-boilerplate/actions/workflows/ci.yml)
+[![CI](https://github.com/bobywan/minetools/actions/workflows/ci.yml/badge.svg)](https://github.com/bobywan/minetools/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![Node](https://img.shields.io/badge/Node.js-24%20LTS-green?logo=node.js)](https://nodejs.org/)
 [![Biome](https://img.shields.io/badge/Biome-lint%20%26%20format-60A5FA?logo=biome)](https://biomejs.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Boilerplate Next.js (App Router) fullstack, prêt à l'emploi pour démarrer un nouveau projet rapidement.
+SPA d'outils d'aide pour Minecraft — design dark gaming, sans base de données, déployable en un clic sur Vercel.
+
+## Fonctionnalités
+
+| Page | URL | Description |
+| ---- | --- | ----------- |
+| Dashboard | `/` | Accueil avec accès rapide à tous les outils |
+| Guide des Minerais | `/minerais` | Couches optimales, biomes et outils requis pour chaque minerai |
+| Portail du Nether | `/portail` | Convertisseur de coordonnées Overworld ↔ Nether en temps réel |
+| Grimoire d'Alchimie | `/potions` | Recettes de potions avec ingrédients dans l'ordre |
+| Registre des Coords | `/coordonnees` | Sauvegarde de lieux en `localStorage` (sans serveur) |
+| Échanges Villageois | `/villageois` | Métiers rentables et leurs meilleures transactions |
+| Design System | `/design` | Référence des tokens et motifs d'interface |
 
 ## Stack
 
-| Outil      | Usage                        |
-| ---------- | ---------------------------- |
-| Next.js 16 | Framework fullstack          |
-| TypeScript | Typage strict                |
-| BiomeJS    | Lint + format (remplace ESLint + Prettier) |
-| Node.js 24 | Runtime LTS                  |
+| Outil | Usage |
+| ----- | ----- |
+| Next.js 16 | Framework fullstack (App Router, rendu statique) |
+| React 19 | UI — Server Components par défaut |
+| Tailwind CSS v4 | Styles — tokens sémantiques via `@theme`, sans config file |
+| TypeScript 5 | Typage strict (`noUncheckedIndexedAccess`, `noImplicitReturns`) |
+| BiomeJS v2 | Lint + format (remplace ESLint + Prettier) |
+| Node.js 24 LTS | Runtime |
 
 ## Démarrage rapide
 
 ```bash
-# 1. Créer le projet depuis le boilerplate (sans historique git)
-npx degit bobywan/boby-boilerplate mon-projet
-cd mon-projet
-git init
-
-# 2. Utiliser la bonne version de Node (nvm ou fnm)
-nvm use   # ou: fnm use
-
-# 3. Installer les dépendances
+# Installer les dépendances
 npm install
 
-# 4. Initialiser le projet (renomme le workspace, met à jour package.json)
-npm run init-project
-
-# 5. Copier les variables d'environnement
+# Copier les variables d'environnement
 cp .env.example .env.local
 
-# 6. Lancer le serveur de développement
+# Lancer le serveur de développement
 npm run dev
 ```
 
 L'application sera disponible sur [http://localhost:3000](http://localhost:3000).
 
-## Mise à jour depuis le boilerplate
-
-### Projet qui utilise déjà le boilerplate
-
-```bash
-npm run sync
-```
-
-### Projet existant sans le boilerplate (première fois)
-
-Copie le script de sync dans le projet, puis lance-le :
-
-```bash
-mkdir -p scripts \
-  && curl -fsSL https://raw.githubusercontent.com/bobywan/boby-boilerplate/main/scripts/sync-boilerplate.sh \
-     -o scripts/sync-boilerplate.sh \
-  && chmod +x scripts/sync-boilerplate.sh \
-  && ./scripts/sync-boilerplate.sh
-```
-
----
-
-Le script télécharge uniquement les fichiers "infrastructure" depuis la branche `main` du boilerplate. Le code applicatif (`app/`, `next.config.ts`, `package.json`, `.env.example`, `README.md`) n'est jamais écrasé.
-
-Pour pointer vers une autre branche :
-
-```bash
-BRANCH=feat/xxx npm run sync
-```
-
-> Après une sync, inspecte les changements avec `git diff` avant de commiter.
-
 ## Scripts disponibles
 
-| Commande             | Description                              |
-| -------------------- | ---------------------------------------- |
-| `npm run dev`        | Lance le serveur de dev avec message de démarrage |
-| `npm run build`      | Build de production                      |
-| `npm run start`      | Démarre le serveur de production         |
-| `npm run init-project` | Renomme le workspace et met à jour package.json |
-| `npm run typecheck`  | Vérifie les types TypeScript             |
-| `npm run sync`       | Synchronise les configs depuis le boilerplate |
-| `npm run lint`       | Analyse le code avec Biome               |
-| `npm run format`     | Formate le code avec Biome               |
-| `npm run check`      | Lint + format + imports en une commande  |
-| `npm run ci`         | Vérification CI (lecture seule)          |
+| Commande | Description |
+| -------- | ----------- |
+| `npm run dev` | Lance le serveur de dev avec message de démarrage |
+| `npm run build` | Build de production |
+| `npm run start` | Démarre le serveur de production |
+| `npm run typecheck` | Vérifie les types TypeScript |
+| `npm run lint` | Analyse le code avec Biome |
+| `npm run format` | Formate le code avec Biome |
+| `npm run check` | Lint + format + imports en une commande |
+| `npm run ci` | Vérification CI (lecture seule) |
 
 ## Structure du projet
 
 ```
 .
-├── .github/workflows/ci.yml   # GitHub Actions CI
-├── .vscode/                   # Config VSCode / Cursor
-├── app/                       # App Router Next.js
-│   ├── error.tsx
-│   ├── layout.tsx
-│   ├── loading.tsx
-│   ├── not-found.tsx
-│   └── page.tsx
-├── public/                    # Assets statiques
+├── app/
+│   ├── coordonnees/page.tsx     # Page 4 : Registre des coordonnées
+│   ├── design/page.tsx          # Page de référence du design system
+│   ├── minerais/page.tsx        # Page 1 : Guide des minerais
+│   ├── portail/page.tsx         # Page 2 : Calculateur portail Nether
+│   ├── potions/page.tsx         # Page 3 : Grimoire d'alchimie
+│   ├── villageois/page.tsx      # Page 5 : Guide des échanges villageois
+│   ├── globals.css              # Tokens sémantiques Minecraft + thème dark
+│   ├── layout.tsx               # Layout racine avec Sidebar
+│   └── page.tsx                 # Dashboard d'accueil
+├── components/
+│   ├── Badge.tsx                # Badge sémantique réutilisable
+│   ├── CoordManager.tsx         # Gestionnaire de coordonnées (localStorage)
+│   ├── MineraiCard.tsx          # Carte minerai
+│   ├── NavLink.tsx              # Lien de navigation avec état actif
+│   ├── PortalCalculator.tsx     # Calculateur portail bidirectionnel
+│   ├── PotionCard.tsx           # Carte potion dépliable
+│   ├── Sidebar.tsx              # Sidebar de navigation
+│   └── VillagerTable.tsx        # Tableau des échanges villageois
+├── lib/data/
+│   ├── minerais.ts              # Données statiques des minerais
+│   ├── potions.ts               # Données statiques des potions
+│   └── villageois.ts            # Données statiques des métiers villageois
+├── .github/workflows/ci.yml     # GitHub Actions CI
+├── .vscode/                     # Config VSCode / Cursor
 ├── scripts/
-│   ├── dev-start.mjs          # Message de démarrage
-│   ├── init-project.sh        # Initialisation d'un nouveau projet
-│   └── sync-boilerplate.sh    # Synchronisation depuis le boilerplate
-├── .env.example               # Variables d'env (template)
-├── .nvmrc                     # Node 24 LTS
-├── biome.json                 # Config Biome (lint + format)
+│   ├── dev-start.mjs            # Message de démarrage coloré
+│   └── sync-boilerplate.sh      # Synchronisation depuis le boilerplate
+├── .env.example
+├── biome.json
 ├── next.config.ts
-├── tsconfig.json
-└── boby-boilerplate.code-workspace
+└── tsconfig.json
+```
+
+## Design System
+
+Le design system utilise des tokens sémantiques inspirés de l'univers Minecraft, définis dans `app/globals.css` via `@theme` Tailwind v4.
+
+| Token | Couleur | Inspiration |
+| ----- | ------- | ----------- |
+| `brand-*` | Vert émeraude | Herbe, émeraude Minecraft |
+| `accent-*` | Cyan glacé | Diamant |
+| `gold-*` | Jaune doré | Or Minecraft |
+| `neutral-*` | Gris ardoise → obsidienne | Pierre, cobblestone, obsidienne |
+
+**Règle absolue :** ne jamais utiliser de palettes Tailwind brutes (`green-500`, etc.) ni de couleurs hex dans les composants. La page `/design` sert de référence visuelle.
+
+## Déploiement sur Vercel
+
+Zero configuration requise. Connecte le dépôt GitHub à Vercel et déploie. Toutes les routes sont générées en statique (`○`), aucune variable d'environnement n'est nécessaire.
+
+```bash
+# Vérifier le build avant de pousser
+npm run build
 ```
 
 ## Variables d'environnement
 
-Copie `.env.example` vers `.env.local` et renseigne les valeurs :
-
-```bash
-cp .env.example .env.local
-```
-
-> Les fichiers `.env*` sont ignorés par git (sauf `.env.example`).
+Aucune variable obligatoire pour ce projet. Copie `.env.example` vers `.env.local` si tu souhaites en ajouter.
 
 ## Headroom — compression de contexte IA
 
-Ce boilerplate embarque une configuration [Headroom](https://github.com/chopratejas/headroom) dans `.cursor/mcp.json`. Headroom est un serveur MCP qui compresse automatiquement le contexte envoyé aux LLMs (60–95% de tokens économisés).
-
-**Prérequis machine (une seule fois) :**
+Ce projet embarque une configuration [Headroom](https://github.com/chopratejas/headroom) dans `.cursor/mcp.json` pour comprimer le contexte envoyé aux LLMs (60–95% de tokens économisés).
 
 ```bash
-# Python 3.10+ requis
+# Prérequis : Python 3.10+
 pip install "headroom-ai[mcp]"
-```
-
-**Vérifier que Cursor détecte le serveur :**
-
-```bash
 headroom mcp status
 ```
-
-Une fois installé, les agents Cursor travaillant sur ce projet ont automatiquement accès aux outils `headroom_compress`, `headroom_retrieve` et `headroom_stats`.
 
 ## Licence
 
