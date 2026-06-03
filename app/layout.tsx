@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Sidebar from "@/components/Sidebar";
 
 export const metadata: Metadata = {
-  title: "boby-boilerplate",
-  description: "Next.js boilerplate",
+  title: {
+    default: "Minetools",
+    template: "%s — Minetools",
+  },
+  description: "Outils d'aide pour Minecraft : minerais, portails, potions, coordonnées et villageois.",
 };
 
 export default function RootLayout({
@@ -13,7 +17,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body>{children}</body>
+      <body>
+        <div className="flex min-h-screen">
+          <Sidebar />
+          <main className="flex-1 min-w-0 overflow-y-auto">
+            {children}
+          </main>
+        </div>
+      </body>
     </html>
   );
 }

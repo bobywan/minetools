@@ -1,0 +1,161 @@
+export type Rarity = "commun" | "peu commun" | "rare" | "épique";
+export type ToolTier = "bois" | "pierre" | "fer" | "diamant" | "nétherite";
+export type Dimension = "overworld" | "nether" | "end";
+
+export type Minerai = {
+  id: string;
+  nom: string;
+  icon: string;
+  dimension: Dimension;
+  yOptimal: number;
+  yMin: number;
+  yMax: number;
+  outil: ToolTier;
+  outilLabel: string;
+  rarete: Rarity;
+  biomes: string[] | null;
+  notes: string;
+};
+
+export const minerais: Minerai[] = [
+  {
+    id: "charbon",
+    nom: "Charbon",
+    icon: "🪨",
+    dimension: "overworld",
+    yOptimal: 96,
+    yMin: 0,
+    yMax: 256,
+    outil: "bois",
+    outilLabel: "Pioche en bois",
+    rarete: "commun",
+    biomes: null,
+    notes: "Très abondant en surface et en falaises. Utile dès le début.",
+  },
+  {
+    id: "fer",
+    nom: "Fer",
+    icon: "🔩",
+    dimension: "overworld",
+    yOptimal: 16,
+    yMin: -64,
+    yMax: 320,
+    outil: "pierre",
+    outilLabel: "Pioche en pierre",
+    rarete: "commun",
+    biomes: null,
+    notes: "Deux pics de génération : Y 16 et Y 232. Cherche dans les falaises.",
+  },
+  {
+    id: "or",
+    nom: "Or",
+    icon: "🥇",
+    dimension: "overworld",
+    yOptimal: -16,
+    yMin: -64,
+    yMax: 32,
+    outil: "fer",
+    outilLabel: "Pioche en fer",
+    rarete: "peu commun",
+    biomes: ["Badlands"],
+    notes: "Abondant dans les Badlands jusqu'à Y 256. En Nether entre Y 10 et Y 117.",
+  },
+  {
+    id: "lapis",
+    nom: "Lapis-lazuli",
+    icon: "🔵",
+    dimension: "overworld",
+    yOptimal: 0,
+    yMin: -64,
+    yMax: 64,
+    outil: "pierre",
+    outilLabel: "Pioche en pierre",
+    rarete: "peu commun",
+    biomes: null,
+    notes: "Indispensable pour l'enchantement. Plus fréquent autour de Y 0.",
+  },
+  {
+    id: "redstone",
+    nom: "Redstone",
+    icon: "❤️",
+    dimension: "overworld",
+    yOptimal: -58,
+    yMin: -64,
+    yMax: 16,
+    outil: "fer",
+    outilLabel: "Pioche en fer",
+    rarete: "peu commun",
+    biomes: null,
+    notes: "Abondant proche du bedrock. Essentiel pour la mécanique de jeu.",
+  },
+  {
+    id: "diamant",
+    nom: "Diamant",
+    icon: "💎",
+    dimension: "overworld",
+    yOptimal: -58,
+    yMin: -64,
+    yMax: 16,
+    outil: "fer",
+    outilLabel: "Pioche en fer",
+    rarete: "rare",
+    biomes: null,
+    notes: "Plus fréquent entre Y -58 et Y -64. Évite d'exposer la veine à l'air.",
+  },
+  {
+    id: "emeraude",
+    nom: "Émeraude",
+    icon: "💚",
+    dimension: "overworld",
+    yOptimal: 236,
+    yMin: -16,
+    yMax: 320,
+    outil: "fer",
+    outilLabel: "Pioche en fer",
+    rarete: "rare",
+    biomes: ["Montagnes"],
+    notes: "Exclusif aux biomes de montagne. Monnaie d'échange avec les villageois.",
+  },
+  {
+    id: "quartz",
+    nom: "Quartz du Nether",
+    icon: "🤍",
+    dimension: "nether",
+    yOptimal: 60,
+    yMin: 10,
+    yMax: 117,
+    outil: "bois",
+    outilLabel: "Pioche en bois",
+    rarete: "commun",
+    biomes: null,
+    notes: "Très abondant dans tout le Nether. Utile pour la déco et les comparateurs.",
+  },
+  {
+    id: "or-nether",
+    nom: "Or du Nether",
+    icon: "🟡",
+    dimension: "nether",
+    yOptimal: 15,
+    yMin: 10,
+    yMax: 117,
+    outil: "bois",
+    outilLabel: "Pioche en bois",
+    rarete: "peu commun",
+    biomes: null,
+    notes: "Drop des pépites d'or. Utile pour troquer avec les Piglins.",
+  },
+  {
+    id: "ancien-debris",
+    nom: "Ancien Débris",
+    icon: "🟫",
+    dimension: "nether",
+    yOptimal: 15,
+    yMin: 8,
+    yMax: 22,
+    outil: "diamant",
+    outilLabel: "Pioche en diamant",
+    rarete: "épique",
+    biomes: null,
+    notes: "Servir pour fabriquer la Nétherite. Blast-mining avec TNT très efficace à Y 15.",
+  },
+];
