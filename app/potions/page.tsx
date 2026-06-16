@@ -40,7 +40,9 @@ export default function PotionsPage() {
         return (
           <section key={cat.id} className="space-y-3">
             <div className="flex items-center gap-2">
-              <span className="text-xl" aria-hidden>{cat.icon}</span>
+              <span className="text-xl" aria-hidden>
+                {cat.icon}
+              </span>
               <h2 className="text-xl font-semibold text-neutral-200">{cat.label}</h2>
               <span className="text-neutral-600 text-sm font-mono">({items.length})</span>
             </div>

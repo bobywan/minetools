@@ -6,6 +6,7 @@ export type Minerai = {
   id: string;
   nom: string;
   icon: string;
+  color: string;
   dimension: Dimension;
   yOptimal: number;
   yMin: number;
@@ -22,6 +23,7 @@ export const minerais: Minerai[] = [
     id: "charbon",
     nom: "Charbon",
     icon: "🪨",
+    color: "#6b7280",
     dimension: "overworld",
     yOptimal: 96,
     yMin: 0,
@@ -36,6 +38,7 @@ export const minerais: Minerai[] = [
     id: "fer",
     nom: "Fer",
     icon: "🔩",
+    color: "#d97706",
     dimension: "overworld",
     yOptimal: 16,
     yMin: -64,
@@ -50,6 +53,7 @@ export const minerais: Minerai[] = [
     id: "or",
     nom: "Or",
     icon: "🥇",
+    color: "#eab308",
     dimension: "overworld",
     yOptimal: -16,
     yMin: -64,
@@ -64,6 +68,7 @@ export const minerais: Minerai[] = [
     id: "lapis",
     nom: "Lapis-lazuli",
     icon: "🔵",
+    color: "#3b82f6",
     dimension: "overworld",
     yOptimal: 0,
     yMin: -64,
@@ -78,6 +83,7 @@ export const minerais: Minerai[] = [
     id: "redstone",
     nom: "Redstone",
     icon: "❤️",
+    color: "#ef4444",
     dimension: "overworld",
     yOptimal: -58,
     yMin: -64,
@@ -92,6 +98,7 @@ export const minerais: Minerai[] = [
     id: "diamant",
     nom: "Diamant",
     icon: "💎",
+    color: "#06b6d4",
     dimension: "overworld",
     yOptimal: -58,
     yMin: -64,
@@ -106,6 +113,7 @@ export const minerais: Minerai[] = [
     id: "emeraude",
     nom: "Émeraude",
     icon: "💚",
+    color: "#10b981",
     dimension: "overworld",
     yOptimal: 236,
     yMin: -16,
@@ -120,6 +128,7 @@ export const minerais: Minerai[] = [
     id: "quartz",
     nom: "Quartz du Nether",
     icon: "🤍",
+    color: "#e5e7eb",
     dimension: "nether",
     yOptimal: 60,
     yMin: 10,
@@ -134,6 +143,7 @@ export const minerais: Minerai[] = [
     id: "or-nether",
     nom: "Or du Nether",
     icon: "🟡",
+    color: "#f59e0b",
     dimension: "nether",
     yOptimal: 15,
     yMin: 10,
@@ -148,6 +158,7 @@ export const minerais: Minerai[] = [
     id: "ancien-debris",
     nom: "Ancien Débris",
     icon: "🟫",
+    color: "#b45309",
     dimension: "nether",
     yOptimal: 15,
     yMin: 8,

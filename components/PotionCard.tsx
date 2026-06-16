@@ -39,7 +39,9 @@ export default function PotionCard({ potion }: PotionCardProps) {
         className="w-full text-left p-5 flex items-center gap-3 cursor-pointer"
         aria-expanded={open}
       >
-        <span className="text-3xl shrink-0" aria-hidden>{potion.icon}</span>
+        <span className="text-3xl shrink-0" aria-hidden>
+          {potion.icon}
+        </span>
         <div className="flex-1 min-w-0">
           <p className="text-neutral-50 font-semibold truncate">{potion.nom}</p>
           <p className="text-neutral-500 text-sm truncate">{potion.description}</p>
@@ -64,12 +66,8 @@ export default function PotionCard({ potion }: PotionCardProps) {
               <span className="text-neutral-500">Durée</span>
               <span className="font-mono text-neutral-200 font-medium">{potion.duree}</span>
             </div>
-            {potion.prolongeable && (
-              <Badge variant="neutral">Prolongeable</Badge>
-            )}
-            {potion.amplifiable && (
-              <Badge variant="accent">Amplifiable II</Badge>
-            )}
+            {potion.prolongeable && <Badge variant="neutral">Prolongeable</Badge>}
+            {potion.amplifiable && <Badge variant="accent">Amplifiable II</Badge>}
           </div>
 
           {/* Recette */}
@@ -81,7 +79,9 @@ export default function PotionCard({ potion }: PotionCardProps) {
                   <span className="flex items-center justify-center w-6 h-6 rounded-full bg-neutral-800 border border-neutral-700 text-neutral-500 text-xs font-mono shrink-0">
                     {index + 1}
                   </span>
-                  <span className="text-xl" aria-hidden>{ing.icon}</span>
+                  <span className="text-xl" aria-hidden>
+                    {ing.icon}
+                  </span>
                   <span className="text-neutral-200 text-sm">{ing.nom}</span>
                   {index < potion.ingredients.length - 1 && (
                     <span className="text-neutral-600 text-xs ml-auto">↓</span>

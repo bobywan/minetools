@@ -22,13 +22,13 @@ export default function MineraiCard({ minerai }: MineraiCardProps) {
   const variant = rarityVariant[minerai.rarete];
 
   return (
-    <article
-      className="rounded-[--radius-card] p-5 flex flex-col gap-4 bg-[var(--color-surface)] transition-all duration-200 hover:[box-shadow:var(--shadow-card-brand)] [box-shadow:var(--shadow-card)]"
-    >
+    <article className="rounded-[--radius-card] p-5 flex flex-col gap-4 bg-[var(--color-surface)] transition-all duration-200 hover:[box-shadow:var(--shadow-card-brand)] [box-shadow:var(--shadow-card)]">
       {/* En-tête */}
       <div className="flex items-start justify-between gap-2">
         <div className="flex items-center gap-3">
-          <span className="text-3xl" aria-hidden>{minerai.icon}</span>
+          <span className="text-3xl" aria-hidden>
+            {minerai.icon}
+          </span>
           <div>
             <p className="text-neutral-50 font-semibold text-lg leading-tight">{minerai.nom}</p>
             <p className="text-neutral-500 text-xs mt-0.5">{dimensionLabel[minerai.dimension]}</p>
@@ -45,7 +45,9 @@ export default function MineraiCard({ minerai }: MineraiCardProps) {
         </div>
         <div className="flex justify-between items-center">
           <span className="text-neutral-400">Plage de génération</span>
-          <span className="font-mono text-neutral-200">Y {minerai.yMin} → {minerai.yMax}</span>
+          <span className="font-mono text-neutral-200">
+            Y {minerai.yMin} → {minerai.yMax}
+          </span>
         </div>
 
         {/* Barre de visualisation */}
@@ -77,7 +79,9 @@ export default function MineraiCard({ minerai }: MineraiCardProps) {
         <div className="flex items-center gap-2 flex-wrap">
           <span className="text-neutral-400 text-sm">Biomes</span>
           {minerai.biomes.map((biome) => (
-            <Badge key={biome} variant="brand">{biome}</Badge>
+            <Badge key={biome} variant="brand">
+              {biome}
+            </Badge>
           ))}
         </div>
       )}

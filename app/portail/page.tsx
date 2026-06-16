@@ -26,14 +26,19 @@ export default function PortailPage() {
         <ul className="space-y-2 text-sm text-neutral-400 list-disc list-inside">
           <li>Le Nether est 8 fois plus "compressé" que l'Overworld.</li>
           <li>
-            <span className="font-mono text-neutral-300">Overworld → Nether :</span> divise X et Z par 8.
+            <span className="font-mono text-neutral-300">Overworld → Nether :</span> divise X et Z
+            par 8.
           </li>
           <li>
-            <span className="font-mono text-neutral-300">Nether → Overworld :</span> multiplie X et Z par 8.
+            <span className="font-mono text-neutral-300">Nether → Overworld :</span> multiplie X et
+            Z par 8.
           </li>
-          <li>La coordonnée Y n'est pas convertie — elle reste indépendante entre les dimensions.</li>
           <li>
-            Pour un portail aligné, place-le aux coordonnées Nether correspondantes à la même hauteur.
+            La coordonnée Y n'est pas convertie — elle reste indépendante entre les dimensions.
+          </li>
+          <li>
+            Pour un portail aligné, place-le aux coordonnées Nether correspondantes à la même
+            hauteur.
           </li>
         </ul>
       </section>

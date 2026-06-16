@@ -15,6 +15,21 @@ const tools = [
     accent: "brand",
   },
   {
+    href: "/dragon",
+    icon: "🐉",
+    title: "Guide du Dragon de l'End",
+    description: "Équipement, stratégie de combat et récompenses pour vaincre le boss final.",
+    accent: "accent",
+  },
+  {
+    href: "/equipement",
+    icon: "🛡️",
+    title: "Guide de l'Équipement",
+    description:
+      "Meilleurs enchantements pour armures, armes et outils — le kit complet nétherite.",
+    accent: "gold",
+  },
+  {
     href: "/portail",
     icon: "🟪",
     title: "Portail du Nether",
@@ -69,9 +84,7 @@ export default function HomePage() {
     <div className="px-6 py-12 max-w-5xl mx-auto space-y-12">
       {/* Hero */}
       <div className="space-y-3">
-        <p className="text-brand-400 text-sm font-mono tracking-widest uppercase">
-          Bienvenue sur
-        </p>
+        <p className="text-brand-400 text-sm font-mono tracking-widest uppercase">Bienvenue sur</p>
         <h1 className="text-5xl font-bold tracking-tight text-neutral-50">
           Mine<span className="text-brand-400">tools</span>
         </h1>
@@ -90,17 +103,16 @@ export default function HomePage() {
               href={tool.href}
               className={`group rounded-[--radius-card] p-5 flex flex-col gap-4 transition-all duration-200 [box-shadow:var(--shadow-card)] bg-[var(--color-surface)] ${styles.shadow}`}
             >
-              <span
-                className={`text-4xl transition-all duration-200 ${styles.icon}`}
-                aria-hidden
-              >
+              <span className={`text-4xl transition-all duration-200 ${styles.icon}`} aria-hidden>
                 {tool.icon}
               </span>
               <div className="space-y-1.5">
                 <p className={`font-semibold text-lg ${styles.title}`}>{tool.title}</p>
                 <p className="text-neutral-400 text-sm leading-relaxed">{tool.description}</p>
               </div>
-              <span className={`text-sm font-medium mt-auto ${styles.title} flex items-center gap-1`}>
+              <span
+                className={`text-sm font-medium mt-auto ${styles.title} flex items-center gap-1`}
+              >
                 Ouvrir <span aria-hidden>→</span>
               </span>
             </Link>

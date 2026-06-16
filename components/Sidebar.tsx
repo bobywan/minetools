@@ -3,6 +3,8 @@ import NavLink from "@/components/NavLink";
 const navItems = [
   { href: "/", icon: "🏠", label: "Accueil" },
   { href: "/minerais", icon: "⛏️", label: "Guide des Minerais" },
+  { href: "/dragon", icon: "🐉", label: "Guide du Dragon" },
+  { href: "/equipement", icon: "🛡️", label: "Guide de l'Équipement" },
   { href: "/portail", icon: "🟪", label: "Portail du Nether" },
   { href: "/potions", icon: "🧪", label: "Grimoire d'Alchimie" },
   { href: "/coordonnees", icon: "📍", label: "Registre des Coords" },
@@ -15,9 +17,13 @@ export default function Sidebar() {
       {/* Logo */}
       <div className="px-4 py-5 border-b border-neutral-800">
         <div className="flex items-center gap-2.5">
-          <span className="text-2xl" aria-hidden>⛏️</span>
+          <span className="text-2xl" aria-hidden>
+            ⛏️
+          </span>
           <div>
-            <p className="text-neutral-50 font-bold text-base leading-tight tracking-tight">Minetools</p>
+            <p className="text-neutral-50 font-bold text-base leading-tight tracking-tight">
+              Minetools
+            </p>
             <p className="text-neutral-500 text-xs">Outils pour Minecraft</p>
           </div>
         </div>

@@ -10,7 +10,9 @@ export default function VillagerTable({ metier }: VillagerTableProps) {
     <article className="rounded-[--radius-card] overflow-hidden bg-[var(--color-surface)] [box-shadow:var(--shadow-card)]">
       {/* En-tête du métier */}
       <div className="px-5 py-4 border-b border-neutral-800 flex items-start gap-3">
-        <span className="text-3xl shrink-0" aria-hidden>{metier.icon}</span>
+        <span className="text-3xl shrink-0" aria-hidden>
+          {metier.icon}
+        </span>
         <div className="flex-1">
           <div className="flex items-center gap-2 flex-wrap">
             <h2 className="text-neutral-50 font-bold text-xl">{metier.nom}</h2>
@@ -31,17 +33,25 @@ export default function VillagerTable({ metier }: VillagerTableProps) {
           >
             {/* Ce que le joueur donne */}
             <div className="flex items-center gap-2 min-w-0 flex-1">
-              <span className="text-lg shrink-0" aria-hidden>{echange.vendIcon}</span>
+              <span className="text-lg shrink-0" aria-hidden>
+                {echange.vendIcon}
+              </span>
               <span className="text-neutral-300 text-sm truncate">{echange.vend}</span>
             </div>
 
             {/* Flèche */}
-            <span className="text-neutral-600 shrink-0" aria-hidden>→</span>
+            <span className="text-neutral-600 shrink-0" aria-hidden>
+              →
+            </span>
 
             {/* Ce que le joueur reçoit */}
             <div className="flex items-center gap-2 min-w-0 flex-1">
-              <span className="text-lg shrink-0" aria-hidden>{echange.contreIcon}</span>
-              <span className="text-neutral-200 text-sm font-medium truncate">{echange.contre}</span>
+              <span className="text-lg shrink-0" aria-hidden>
+                {echange.contreIcon}
+              </span>
+              <span className="text-neutral-200 text-sm font-medium truncate">
+                {echange.contre}
+              </span>
             </div>
 
             {/* Badge rentable */}

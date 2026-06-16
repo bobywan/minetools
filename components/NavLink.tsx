@@ -22,13 +22,14 @@ export default function NavLink({ href, children, icon }: NavLinkProps) {
           : "text-neutral-400 hover:text-neutral-100 hover:bg-neutral-800"
       }`}
     >
-      <span className={`text-base transition-transform duration-150 group-hover:scale-110 ${isActive ? "" : "grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100"}`} aria-hidden>
+      <span
+        className={`text-base transition-transform duration-150 group-hover:scale-110 ${isActive ? "" : "grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100"}`}
+        aria-hidden
+      >
         {icon}
       </span>
       <span>{children}</span>
-      {isActive && (
-        <span className="ml-auto w-1.5 h-1.5 rounded-full bg-brand-400" aria-hidden />
-      )}
+      {isActive && <span className="ml-auto w-1.5 h-1.5 rounded-full bg-brand-400" aria-hidden />}
     </Link>
   );
 }

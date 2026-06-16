@@ -4,7 +4,8 @@ import { metiers } from "@/lib/data/villageois";
 
 export const metadata: Metadata = {
   title: "Échanges Villageois",
-  description: "Les métiers les plus rentables et leurs meilleures transactions avec les villageois Minecraft.",
+  description:
+    "Les métiers les plus rentables et leurs meilleures transactions avec les villageois Minecraft.",
 };
 
 export default function VillageoisPage() {
@@ -24,8 +25,9 @@ export default function VillageoisPage() {
       <div className="rounded-lg border border-gold-800 bg-gold-950 px-4 py-3 text-gold-300 text-sm space-y-1">
         <p className="font-semibold">Astuce : Réinitialiser un villageois</p>
         <p>
-          Casse et replace le bloc de métier du villageois pour réinitialiser ses échanges tant qu'il
-          n'a pas été commercé. Utilise cette technique pour obtenir Mending chez le Bibliothécaire.
+          Casse et replace le bloc de métier du villageois pour réinitialiser ses échanges tant
+          qu'il n'a pas été commercé. Utilise cette technique pour obtenir Mending chez le
+          Bibliothécaire.
         </p>
       </div>
 

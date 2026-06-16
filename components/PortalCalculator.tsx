@@ -59,7 +59,9 @@ function CoordInputGroup({
     <div className="rounded-[--radius-card] p-5 space-y-4 bg-[var(--color-surface)] [box-shadow:var(--shadow-card)]">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <span className="text-xl" aria-hidden>{icon}</span>
+          <span className="text-xl" aria-hidden>
+            {icon}
+          </span>
           <h2 className={`text-lg font-semibold ${accentClass}`}>{label}</h2>
         </div>
         <CopyButton text={copyText} />
@@ -68,7 +70,10 @@ function CoordInputGroup({
       <div className="grid grid-cols-2 gap-3">
         {(["x", "z"] as const).map((axis) => (
           <div key={axis} className="space-y-1.5">
-            <label className="text-neutral-400 text-sm font-medium uppercase tracking-wide" htmlFor={`${label}-${axis}`}>
+            <label
+              className="text-neutral-400 text-sm font-medium uppercase tracking-wide"
+              htmlFor={`${label}-${axis}`}
+            >
               {axis.toUpperCase()}
             </label>
             {readOnly ? (
@@ -94,8 +99,8 @@ function CoordInputGroup({
 
       {readOnly && result && (
         <p className="font-mono text-sm text-neutral-500 text-center">
-          X: <span className={`font-bold ${accentClass}`}>{result.x}</span>
-          {" "}/ Z: <span className={`font-bold ${accentClass}`}>{result.z}</span>
+          X: <span className={`font-bold ${accentClass}`}>{result.x}</span> / Z:{" "}
+          <span className={`font-bold ${accentClass}`}>{result.z}</span>
         </p>
       )}
     </div>
@@ -165,7 +170,10 @@ export default function PortalCalculator() {
         </div>
 
         {/* Flèche centrale */}
-        <div className="hidden md:flex items-center justify-center absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" aria-hidden>
+        <div
+          className="hidden md:flex items-center justify-center absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none"
+          aria-hidden
+        >
           <span className="text-2xl text-neutral-600">⇄</span>
         </div>
 

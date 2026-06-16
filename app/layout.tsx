@@ -7,7 +7,8 @@ export const metadata: Metadata = {
     default: "Minetools",
     template: "%s — Minetools",
   },
-  description: "Outils d'aide pour Minecraft : minerais, portails, potions, coordonnées et villageois.",
+  description:
+    "Outils d'aide pour Minecraft : minerais, portails, potions, coordonnées et villageois.",
 };
 
 export default function RootLayout({
@@ -20,9 +21,7 @@ export default function RootLayout({
       <body>
         <div className="flex min-h-screen">
           <Sidebar />
-          <main className="flex-1 min-w-0 overflow-y-auto">
-            {children}
-          </main>
+          <main className="flex-1 min-w-0 overflow-y-auto">{children}</main>
         </div>
       </body>
     </html>

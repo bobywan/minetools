@@ -7,14 +7,10 @@ type BadgeProps = {
 };
 
 const variantClasses: Record<BadgeVariant, string> = {
-  brand:
-    "bg-brand-950 text-brand-400 border border-brand-800",
-  accent:
-    "bg-accent-950 text-accent-400 border border-accent-800",
-  gold:
-    "bg-gold-950 text-gold-400 border border-gold-800",
-  neutral:
-    "bg-neutral-800 text-neutral-300 border border-neutral-700",
+  brand: "bg-brand-950 text-brand-400 border border-brand-800",
+  accent: "bg-accent-950 text-accent-400 border border-accent-800",
+  gold: "bg-gold-950 text-gold-400 border border-gold-800",
+  neutral: "bg-neutral-800 text-neutral-300 border border-neutral-700",
 };
 
 export default function Badge({ children, variant = "neutral", className = "" }: BadgeProps) {

@@ -16,8 +16,8 @@ export default function CoordonneesPage() {
           Registre des Coordonnées
         </h1>
         <p className="text-neutral-400 text-lg max-w-xl">
-          Sauvegarde tes lieux importants. Les données sont stockées localement dans ton navigateur —
-          rien n'est envoyé sur un serveur.
+          Sauvegarde tes lieux importants. Les données sont stockées localement dans ton navigateur
+          — rien n'est envoyé sur un serveur.
         </p>
       </div>
 

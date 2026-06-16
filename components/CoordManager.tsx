@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import Badge from "@/components/Badge";
 
 type Lieu = {
@@ -81,9 +81,7 @@ export default function CoordManager() {
   return (
     <div className="space-y-8">
       {/* Formulaire */}
-      <div
-        className="rounded-[--radius-card] p-5 space-y-4 bg-[var(--color-surface)] [box-shadow:var(--shadow-card)]"
-      >
+      <div className="rounded-[--radius-card] p-5 space-y-4 bg-[var(--color-surface)] [box-shadow:var(--shadow-card)]">
         <h2 className="text-neutral-200 font-semibold text-lg">Ajouter un lieu</h2>
 
         <div className="space-y-3">
@@ -154,19 +152,23 @@ export default function CoordManager() {
       {/* Liste */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <h2 className="text-neutral-200 font-semibold text-lg">
-            Mes lieux sauvegardés
-          </h2>
+          <h2 className="text-neutral-200 font-semibold text-lg">Mes lieux sauvegardés</h2>
           {lieux.length > 0 && (
-            <Badge variant="neutral">{lieux.length} lieu{lieux.length > 1 ? "x" : ""}</Badge>
+            <Badge variant="neutral">
+              {lieux.length} lieu{lieux.length > 1 ? "x" : ""}
+            </Badge>
           )}
         </div>
 
         {lieux.length === 0 ? (
           <div className="rounded-[--radius-card] p-8 text-center bg-[var(--color-surface)] [box-shadow:var(--shadow-card)]">
-            <p className="text-neutral-500 text-4xl mb-3" aria-hidden>📍</p>
+            <p className="text-neutral-500 text-4xl mb-3" aria-hidden>
+              📍
+            </p>
             <p className="text-neutral-400 text-sm">Aucun lieu sauvegardé pour l'instant.</p>
-            <p className="text-neutral-600 text-xs mt-1">Tes lieux sont stockés localement dans ton navigateur.</p>
+            <p className="text-neutral-600 text-xs mt-1">
+              Tes lieux sont stockés localement dans ton navigateur.
+            </p>
           </div>
         ) : (
           <div className="space-y-2">
@@ -175,15 +177,15 @@ export default function CoordManager() {
                 key={lieu.id}
                 className="rounded-[--radius-card] p-4 bg-[var(--color-surface)] [box-shadow:var(--shadow-card)] flex items-start gap-4"
               >
-                <span className="text-xl mt-0.5 shrink-0" aria-hidden>📍</span>
+                <span className="text-xl mt-0.5 shrink-0" aria-hidden>
+                  📍
+                </span>
                 <div className="flex-1 min-w-0 space-y-1">
                   <p className="text-neutral-100 font-semibold truncate">{lieu.nom}</p>
                   <p className="text-brand-400 font-mono text-sm">
                     X: {lieu.x} / Y: {lieu.y} / Z: {lieu.z}
                   </p>
-                  {lieu.note && (
-                    <p className="text-neutral-500 text-xs truncate">{lieu.note}</p>
-                  )}
+                  {lieu.note && <p className="text-neutral-500 text-xs truncate">{lieu.note}</p>}
                 </div>
                 <div className="shrink-0 flex items-center gap-2">
                   {deleteId === lieu.id ? (
