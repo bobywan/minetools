@@ -44,10 +44,6 @@ main() {
     ".nvmrc"
     ".vscode/settings.json"
     ".vscode/extensions.json"
-    ".cursor/rules/project-stack.mdc"
-    ".cursor/rules/typescript-react.mdc"
-    ".cursor/rules/tailwind.mdc"
-    ".cursor/skills/boilerplate-conventions/SKILL.md"
     "scripts/init-project.sh"
   )
 
@@ -56,7 +52,6 @@ main() {
     files+=(
       "tsconfig.json"
       ".github/workflows/ci.yml"
-      ".cursor/rules/nextjs-app-router.mdc"
       "scripts/dev-start.mjs"
     )
   fi
