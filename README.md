@@ -90,8 +90,7 @@ L'application sera disponible sur [http://localhost:3000](http://localhost:3000)
 ├── .github/workflows/ci.yml     # GitHub Actions CI
 ├── .vscode/                     # Config VSCode
 ├── scripts/
-│   ├── dev-start.mjs            # Message de démarrage coloré
-│   └── sync-boilerplate.sh      # Synchronisation depuis le boilerplate
+│   └── dev-start.mjs            # Message de démarrage coloré
 ├── .env.example
 ├── biome.json
 ├── next.config.ts
