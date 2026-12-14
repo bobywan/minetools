@@ -88,10 +88,9 @@ L'application sera disponible sur [http://localhost:3000](http://localhost:3000)
 │   ├── potions.ts               # Données statiques des potions
 │   └── villageois.ts            # Données statiques des métiers villageois
 ├── .github/workflows/ci.yml     # GitHub Actions CI
-├── .vscode/                     # Config VSCode / Cursor
+├── .vscode/                     # Config VSCode
 ├── scripts/
-│   ├── dev-start.mjs            # Message de démarrage coloré
-│   └── sync-boilerplate.sh      # Synchronisation depuis le boilerplate
+│   └── dev-start.mjs            # Message de démarrage coloré
 ├── .env.example
 ├── biome.json
 ├── next.config.ts
@@ -123,16 +122,6 @@ npm run build
 ## Variables d'environnement
 
 Aucune variable obligatoire pour ce projet. Copie `.env.example` vers `.env.local` si tu souhaites en ajouter.
-
-## Headroom — compression de contexte IA
-
-Ce projet embarque une configuration [Headroom](https://github.com/chopratejas/headroom) dans `.cursor/mcp.json` pour comprimer le contexte envoyé aux LLMs (60–95% de tokens économisés).
-
-```bash
-# Prérequis : Python 3.10+
-pip install "headroom-ai[mcp]"
-headroom mcp status
-```
 
 ## Licence
 
