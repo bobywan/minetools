@@ -11,26 +11,26 @@ SPA d'outils d'aide pour Minecraft — design dark gaming, sans base de données
 
 ## Fonctionnalités
 
-| Page | URL | Description |
-| ---- | --- | ----------- |
-| Dashboard | `/` | Accueil avec accès rapide à tous les outils |
-| Guide des Minerais | `/minerais` | Couches optimales, biomes et outils requis pour chaque minerai |
-| Portail du Nether | `/portail` | Convertisseur de coordonnées Overworld ↔ Nether en temps réel |
-| Grimoire d'Alchimie | `/potions` | Recettes de potions avec ingrédients dans l'ordre |
-| Registre des Coords | `/coordonnees` | Sauvegarde de lieux en `localStorage` (sans serveur) |
-| Échanges Villageois | `/villageois` | Métiers rentables et leurs meilleures transactions |
-| Design System | `/design` | Référence des tokens et motifs d'interface |
+| Page                | URL            | Description                                                    |
+| ------------------- | -------------- | -------------------------------------------------------------- |
+| Dashboard           | `/`            | Accueil avec accès rapide à tous les outils                    |
+| Guide des Minerais  | `/minerais`    | Couches optimales, biomes et outils requis pour chaque minerai |
+| Portail du Nether   | `/portail`     | Convertisseur de coordonnées Overworld ↔ Nether en temps réel  |
+| Grimoire d'Alchimie | `/potions`     | Recettes de potions avec ingrédients dans l'ordre              |
+| Registre des Coords | `/coordonnees` | Sauvegarde de lieux en `localStorage` (sans serveur)           |
+| Échanges Villageois | `/villageois`  | Métiers rentables et leurs meilleures transactions             |
+| Design System       | `/design`      | Référence des tokens et motifs d'interface                     |
 
 ## Stack
 
-| Outil | Usage |
-| ----- | ----- |
-| Next.js 16 | Framework fullstack (App Router, rendu statique) |
-| React 19 | UI — Server Components par défaut |
-| Tailwind CSS v4 | Styles — tokens sémantiques via `@theme`, sans config file |
-| TypeScript 5 | Typage strict (`noUncheckedIndexedAccess`, `noImplicitReturns`) |
-| BiomeJS v2 | Lint + format (remplace ESLint + Prettier) |
-| Node.js 24 LTS | Runtime |
+| Outil           | Usage                                                           |
+| --------------- | --------------------------------------------------------------- |
+| Next.js 16      | Framework fullstack (App Router, rendu statique)                |
+| React 19        | UI — Server Components par défaut                               |
+| Tailwind CSS v4 | Styles — tokens sémantiques via `@theme`, sans config file      |
+| TypeScript 5    | Typage strict (`noUncheckedIndexedAccess`, `noImplicitReturns`) |
+| BiomeJS v2      | Lint + format (remplace ESLint + Prettier)                      |
+| Node.js 24 LTS  | Runtime                                                         |
 
 ## Démarrage rapide
 
@@ -49,16 +49,16 @@ L'application sera disponible sur [http://localhost:3000](http://localhost:3000)
 
 ## Scripts disponibles
 
-| Commande | Description |
-| -------- | ----------- |
-| `npm run dev` | Lance le serveur de dev avec message de démarrage |
-| `npm run build` | Build de production |
-| `npm run start` | Démarre le serveur de production |
-| `npm run typecheck` | Vérifie les types TypeScript |
-| `npm run lint` | Analyse le code avec Biome |
-| `npm run format` | Formate le code avec Biome |
-| `npm run check` | Lint + format + imports en une commande |
-| `npm run ci` | Vérification CI (lecture seule) |
+| Commande            | Description                                       |
+| ------------------- | ------------------------------------------------- |
+| `npm run dev`       | Lance le serveur de dev avec message de démarrage |
+| `npm run build`     | Build de production                               |
+| `npm run start`     | Démarre le serveur de production                  |
+| `npm run typecheck` | Vérifie les types TypeScript                      |
+| `npm run lint`      | Analyse le code avec Biome                        |
+| `npm run format`    | Formate le code avec Biome                        |
+| `npm run check`     | Lint + format + imports en une commande           |
+| `npm run ci`        | Vérification CI (lecture seule)                   |
 
 ## Structure du projet
 
@@ -101,11 +101,11 @@ L'application sera disponible sur [http://localhost:3000](http://localhost:3000)
 
 Le design system utilise des tokens sémantiques inspirés de l'univers Minecraft, définis dans `app/globals.css` via `@theme` Tailwind v4.
 
-| Token | Couleur | Inspiration |
-| ----- | ------- | ----------- |
-| `brand-*` | Vert émeraude | Herbe, émeraude Minecraft |
-| `accent-*` | Cyan glacé | Diamant |
-| `gold-*` | Jaune doré | Or Minecraft |
+| Token       | Couleur                   | Inspiration                     |
+| ----------- | ------------------------- | ------------------------------- |
+| `brand-*`   | Vert émeraude             | Herbe, émeraude Minecraft       |
+| `accent-*`  | Cyan glacé                | Diamant                         |
+| `gold-*`    | Jaune doré                | Or Minecraft                    |
 | `neutral-*` | Gris ardoise → obsidienne | Pierre, cobblestone, obsidienne |
 
 **Règle absolue :** ne jamais utiliser de palettes Tailwind brutes (`green-500`, etc.) ni de couleurs hex dans les composants. La page `/design` sert de référence visuelle.
