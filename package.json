@@ -15,7 +15,8 @@
     "format": "biome format --write .",
     "check": "biome check --write .",
     "ci": "biome ci .",
-    "release:plan": "node scripts/release.mjs"
+    "release:plan": "node scripts/release.mjs",
+    "test:release": "node --test scripts/release.check.mjs"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
