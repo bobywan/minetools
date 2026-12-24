@@ -4,6 +4,9 @@ Toutes les modifications notables de ce projet sont documentées ici.
 
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
+> **Fichier figé.** Les versions sont désormais posées au merge sur `main` et leurs notes publiées dans les
+> [Releases GitHub](https://github.com/bobywan/minetools/releases) (voir [CONTRIBUTING.md](CONTRIBUTING.md#commits-et-versions)).
+
 ---
 
 ## [0.1.0] — 2026-06-03
