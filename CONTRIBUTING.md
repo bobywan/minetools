@@ -34,6 +34,6 @@ Le type décide de la version ([SemVer](https://semver.org/lang/fr/)) :
 | `type!:` ou pied `BREAKING CHANGE: …`           | majeure (`0.4.0` → `1.0.0`)               |
 | `docs`, `test`, `ci`, `chore`, `style`, `build` | aucune : publiés avec la version suivante |
 
-Après chaque merge sur `main`, le workflow `release` pose le tag `vX.Y.Z` et publie la release GitHub avec ses notes
+Après chaque merge sur `main`, le job `release` de la CI (après `ci`) pose le tag `vX.Y.Z` et publie la release GitHub avec ses notes
 (`scripts/release.mjs`). `npm run release:plan` montre les tags à venir. Ne jamais poser de tag à la main.
 `CHANGELOG.md` est figé : l'historique vit dans les [Releases](https://github.com/bobywan/minetools/releases).
